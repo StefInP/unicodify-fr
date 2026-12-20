@@ -397,7 +397,7 @@ function autocorrect(event) {
             if (insert === "'") {
                 insert = re.test(previouschar) ? "‘" : "’";
             } else if (insert === '"') {
-                insert = re.test(previouschar) ? "“" : "”";
+                insert = re.test(previouschar) ? "« " : " »";
             }
             output = true;
         }
